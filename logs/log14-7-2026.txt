@@ -1,0 +1,1029 @@
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch008
+After pass=Branch008
+fileList.length=3
+CLO_BOFD:416886506
+CLO_SORTCD:416240151
+CLO_TRANCD:29
+CLO_AMOUNT:20000000
+CLO_PAYEE_ACCNO:0099966000001008
+M B SUPPLIERS          
+CLO_PAYEE_ACCNMM B SUPPLIERS
+clearingType14
+clo_olbc14072026C0100005
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886506
+CLO_SORTCD:416014018
+CLO_TRANCD:10
+CLO_AMOUNT:10000000
+CLO_PAYEE_ACCNO:0000068007107601
+MR FARNE SUBHASH  JAYRAM
+CLO_PAYEE_ACCNMMR FARNE SUBHASH  JAYRAM
+clearingType14
+clo_olbc14072026C0100007
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886506
+CLO_SORTCD:416013153
+CLO_TRANCD:10
+CLO_AMOUNT:5000000
+CLO_PAYEE_ACCNO:0160910110012113
+MR CHAVAN KISHOR  RAMA  
+CLO_PAYEE_ACCNMMR CHAVAN KISHOR  RAMA
+clearingType14
+clo_olbc14072026C0100009
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+verify create===true
+recordCounter:3
+insertResult:3
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/8/ClearingOutward/Images/
+fileList.length :12
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111000432416240151049823140726.txt
+
+000432416240151049823140726.txt is Deleted.
+
+
+itemMicrFileName=111111056557416014018002520140726.txt
+
+056557416014018002520140726.txt is Deleted.
+
+
+itemMicrFileName=111111100311416013153018155140726.txt
+
+100311416013153018155140726.txt is Deleted.
+(1+noOfCheques)::>>4
+counter::>>0
+Total number Of Cheque :3
+Total number Amount :350000.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch006
+After pass=Branch006
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch006
+After pass=Branch0065
+fileList.length=3
+CLO_BOFD:416886151
+CLO_SORTCD:416386204
+CLO_TRANCD:11
+CLO_AMOUNT:1830000
+CLO_PAYEE_ACCNO:0024002100001500
+MR KALKUTAGI LAXMAN  SHA
+CLO_PAYEE_ACCNMMR KALKUTAGI LAXMAN  SHA
+clearingType14
+clo_olbc14072026C0100001
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416013156
+CLO_TRANCD:10
+CLO_AMOUNT:3500000
+CLO_PAYEE_ACCNO:0091910110018608
+NALAWADE AMAR VILAS      
+CLO_PAYEE_ACCNMNALAWADE AMAR VILAS
+clearingType14
+clo_olbc14072026C0100002
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416407153
+CLO_TRANCD:10
+CLO_AMOUNT:1500000
+CLO_PAYEE_ACCNO:0009010500009613
+KALPDRUM GRAMIN BIGSHES
+CLO_PAYEE_ACCNMKALPDRUM GRAMIN BIGSHES
+clearingType14
+clo_olbc14072026C0100003
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416002590
+CLO_TRANCD:30
+CLO_AMOUNT:1000000
+CLO_PAYEE_ACCNO:0000043788781792
+ARIHANT  TRADING CO     
+CLO_PAYEE_ACCNMARIHANT  TRADING CO
+clearingType14
+clo_olbc14072026C0100004
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416831202
+CLO_TRANCD:11
+CLO_AMOUNT:3000000
+CLO_PAYEE_ACCNO:0020002020000688
+SHRI SIDDESHWAR MANUFACTU
+CLO_PAYEE_ACCNMSHRI SIDDESHWAR MANUFACTU
+clearingType14
+clo_olbc14072026C0100006
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416831202
+CLO_TRANCD:11
+CLO_AMOUNT:1800000
+CLO_PAYEE_ACCNO:0020002020000688
+SHRI SIDDESHWAR MANUFACTU
+CLO_PAYEE_ACCNMSHRI SIDDESHWAR MANUFACTU
+clearingType14
+clo_olbc14072026C0100008
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416488152
+CLO_TRANCD:31
+CLO_AMOUNT:32900000
+CLO_PAYEE_ACCNO:0001033005118315
+ANMOL STONE SUPPLIERS    
+CLO_PAYEE_ACCNMANMOL STONE SUPPLIERS
+clearingType14
+clo_olbc14072026C0100010
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416049502
+CLO_TRANCD:29
+CLO_AMOUNT:4168000
+CLO_PAYEE_ACCNO:0014850200004978
+MAHESH TRADERS           
+CLO_PAYEE_ACCNMMAHESH TRADERS
+clearingType14
+clo_olbc14072026C0100011
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416387152
+CLO_TRANCD:11
+CLO_AMOUNT:1000000
+CLO_PAYEE_ACCNO:0021010001017780
+JAYSINGPUR NAGARPALIKA NO
+CLO_PAYEE_ACCNMJAYSINGPUR NAGARPALIKA NO
+clearingType14
+clo_olbc14072026C0100014
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416024003
+CLO_TRANCD:29
+CLO_AMOUNT:5000000
+CLO_PAYEE_ACCNO:0000000000000000
+VARDHMAN FOODS           
+CLO_PAYEE_ACCNMVARDHMAN FOODS
+clearingType14
+clo_olbc14072026C0100016
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416002001
+CLO_TRANCD:30
+CLO_AMOUNT:295000
+CLO_PAYEE_ACCNO:0000040349599338
+HERALAGE DILIP  ASHOK    
+CLO_PAYEE_ACCNMHERALAGE DILIP  ASHOK
+clearingType14
+clo_olbc14072026C0100018
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416014018
+CLO_TRANCD:10
+CLO_AMOUNT:6000000
+CLO_PAYEE_ACCNO:0000060007447239
+KARYAPPA H U F BABU  ANNA
+CLO_PAYEE_ACCNMKARYAPPA H U F BABU  ANNA
+clearingType14
+clo_olbc14072026C0100020
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416013201
+CLO_TRANCD:11
+CLO_AMOUNT:1645800
+CLO_PAYEE_ACCNO:0091520110001756
+SAKSHAM NAGARI SAHAKARI P
+CLO_PAYEE_ACCNMSAKSHAM NAGARI SAHAKARI P
+clearingType14
+clo_olbc14072026C0100023
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:415819101
+CLO_TRANCD:11
+CLO_AMOUNT:1000000
+CLO_PAYEE_ACCNO:0200043010000507
+PRINCE CREATION          
+CLO_PAYEE_ACCNMPRINCE CREATION
+clearingType14
+clo_olbc14072026C0100024
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416013005
+CLO_TRANCD:13
+CLO_AMOUNT:739400
+CLO_PAYEE_ACCNO:0091030110000173
+M S ANUJ MARKETING       
+CLO_PAYEE_ACCNMM S ANUJ MARKETING
+clearingType14
+clo_olbc14072026C0100025
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:403016022
+CLO_TRANCD:29
+CLO_AMOUNT:1529500
+CLO_PAYEE_ACCNO:0000000595748982
+POPULAR FOODS            
+CLO_PAYEE_ACCNMPOPULAR FOODS
+clearingType14
+clo_olbc14072026C0100033
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+recordCounter:16
+insertResult:16
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+fileList.length :64
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111000071416387152002735140726.txt
+
+000071416387152002735140726.txt is Deleted.
+
+
+itemMicrFileName=111111033426416049502511485140726.txt
+
+033426416049502511485140726.txt is Deleted.
+
+
+itemMicrFileName=111111039147415819101000507140726.txt
+
+039147415819101000507140726.txt is Deleted.
+
+
+itemMicrFileName=111111056876403016022003781140726.txt
+
+056876403016022003781140726.txt is Deleted.
+
+
+itemMicrFileName=111111119318416831202000688140726.txt
+
+119318416831202000688140726.txt is Deleted.
+
+
+itemMicrFileName=111111119321416831202000688140726.txt
+
+119321416831202000688140726.txt is Deleted.
+
+
+itemMicrFileName=111111214240416488152118315140726.txt
+
+214240416488152118315140726.txt is Deleted.
+
+
+itemMicrFileName=111111229164416407153009613140726.txt
+
+229164416407153009613140726.txt is Deleted.
+
+
+itemMicrFileName=111111256174416014018000165140726.txt
+
+256174416014018000165140726.txt is Deleted.
+
+
+itemMicrFileName=111111274860416013156004922140726.txt
+
+274860416013156004922140726.txt is Deleted.
+
+
+itemMicrFileName=111111306618416386204000001140726.txt
+
+306618416386204000001140726.txt is Deleted.
+
+
+itemMicrFileName=111111310580416024003000000140726.txt
+
+310580416024003000000140726.txt is Deleted.
+
+
+itemMicrFileName=111111398035416013005004426140726.txt
+
+398035416013005004426140726.txt is Deleted.
+
+
+itemMicrFileName=111111863281416013201020016140726.txt
+
+863281416013201020016140726.txt is Deleted.
+
+
+itemMicrFileName=111111936428416002590000062140726.txt
+
+936428416002590000062140726.txt is Deleted.
+
+
+itemMicrFileName=111111953142416002001001771140726.txt
+
+953142416002001001771140726.txt is Deleted.
+(1+noOfCheques)::>>17
+counter::>>0
+Total number Of Cheque :16
+Total number Amount :669077.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch006
+After pass=Branch006
+fileList.length=3
+CLO_BOFD:416886504
+CLO_SORTCD:416013522
+CLO_TRANCD:10
+CLO_AMOUNT:89700000
+CLO_PAYEE_ACCNO:0093610100006177
+KARMVEER BHAURAO PATIL NA
+CLO_PAYEE_ACCNMKARMVEER BHAURAO PATIL NA
+clearingType14
+clo_olbc14072026C0100012
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416002767
+CLO_TRANCD:31
+CLO_AMOUNT:50000000
+CLO_PAYEE_ACCNO:0000030617455730
+MR ABDAN VINODKUMAR  ANN
+CLO_PAYEE_ACCNMMR ABDAN VINODKUMAR  ANN
+clearingType14
+clo_olbc14072026C0100013
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416002767
+CLO_TRANCD:31
+CLO_AMOUNT:65000000
+CLO_PAYEE_ACCNO:0000030617455730
+MR ABDAN VINODKUMAR  ANN
+CLO_PAYEE_ACCNMMR ABDAN VINODKUMAR  ANN
+clearingType14
+clo_olbc14072026C0100015
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416013531
+CLO_TRANCD:13
+CLO_AMOUNT:1765200
+CLO_PAYEE_ACCNO:0094630110000022
+MAYANK ELECTRICALS       
+CLO_PAYEE_ACCNMMAYANK ELECTRICALS
+clearingType14
+clo_olbc14072026C0100017
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416013509
+CLO_TRANCD:11
+CLO_AMOUNT:561400
+CLO_PAYEE_ACCNO:0092220110000517
+MAYANK ELECTRICALS       
+CLO_PAYEE_ACCNMMAYANK ELECTRICALS
+clearingType14
+clo_olbc14072026C0100019
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416401005
+CLO_TRANCD:10
+CLO_AMOUNT:5100000
+CLO_PAYEE_ACCNO:0000006040001613
+PATIL REKHA SANDIP       
+CLO_PAYEE_ACCNMPATIL REKHA SANDIP
+clearingType14
+clo_olbc14072026C0100021
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416013006
+CLO_TRANCD:10
+CLO_AMOUNT:40000000
+CLO_PAYEE_ACCNO:0090310110006149
+MR SHELAKE NITESH  DATTA
+CLO_PAYEE_ACCNMMR SHELAKE NITESH  DATTA
+clearingType14
+clo_olbc14072026C0100022
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416023002
+CLO_TRANCD:31
+CLO_AMOUNT:60000000
+CLO_PAYEE_ACCNO:0012771000001380
+JADHAV MANOJJ TANAJI     
+CLO_PAYEE_ACCNMJADHAV MANOJJ TANAJI
+clearingType14
+clo_olbc14072026C0100026
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416023002
+CLO_TRANCD:31
+CLO_AMOUNT:29140600
+CLO_PAYEE_ACCNO:0012771000001380
+JADHAV MANOJJ TANAJI     
+CLO_PAYEE_ACCNMJADHAV MANOJJ TANAJI
+clearingType14
+clo_olbc14072026C0100027
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416013201
+CLO_TRANCD:10
+CLO_AMOUNT:10000000
+CLO_PAYEE_ACCNO:0091510110001332
+MR LIGADE SHITAL  DILIP 
+CLO_PAYEE_ACCNMMR LIGADE SHITAL  DILIP
+clearingType14
+clo_olbc14072026C0100028
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416012504
+CLO_TRANCD:30
+CLO_AMOUNT:5592500
+CLO_PAYEE_ACCNO:0011560500001017
+M S   SWASTIK  TRADERS PR
+CLO_PAYEE_ACCNMM S   SWASTIK  TRADERS PR
+clearingType14
+clo_olbc14072026C0100029
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:415234201
+CLO_TRANCD:29
+CLO_AMOUNT:20000000
+CLO_PAYEE_ACCNO:0000201002677461
+KONNUR DEVELOPERS        
+CLO_PAYEE_ACCNMKONNUR DEVELOPERS
+clearingType14
+clo_olbc14072026C0100030
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416485201
+CLO_TRANCD:29
+CLO_AMOUNT:1110800
+CLO_PAYEE_ACCNO:0000003813063460
+PATIL DUNDAPPA  KALGONDA 
+CLO_PAYEE_ACCNMPATIL DUNDAPPA  KALGONDA
+clearingType14
+clo_olbc14072026C0100031
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416014501
+CLO_TRANCD:10
+CLO_AMOUNT:50000000
+CLO_PAYEE_ACCNO:0000060136461369
+MR SHINDE RAJU  ASHOK   
+CLO_PAYEE_ACCNMMR SHINDE RAJU  ASHOK
+clearingType14
+clo_olbc14072026C0100034
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886504
+CLO_SORTCD:416211202
+CLO_TRANCD:31
+CLO_AMOUNT:44000000
+CLO_PAYEE_ACCNO:0925010054284710
+SHINDE ADITYA RAJU       
+CLO_PAYEE_ACCNMSHINDE ADITYA RAJU
+clearingType14
+clo_olbc14072026C0100035
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+recordCounter:15
+insertResult:15
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+fileList.length :60
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111000003416023002001380140726.txt
+
+000003416023002001380140726.txt is Deleted.
+
+
+itemMicrFileName=111111000004416023002001380140726.txt
+
+000004416023002001380140726.txt is Deleted.
+
+
+itemMicrFileName=111111000167416012504501017140726.txt
+
+000167416012504501017140726.txt is Deleted.
+
+
+itemMicrFileName=111111001512416485201000111140726.txt
+
+001512416485201000111140726.txt is Deleted.
+
+
+itemMicrFileName=111111017979416002767006885140726.txt
+
+017979416002767006885140726.txt is Deleted.
+
+
+itemMicrFileName=111111017980416002767006885140726.txt
+
+017980416002767006885140726.txt is Deleted.
+
+
+itemMicrFileName=111111079174416401005001613140726.txt
+
+079174416401005001613140726.txt is Deleted.
+
+
+itemMicrFileName=111111083634416014501003515140726.txt
+
+083634416014501003515140726.txt is Deleted.
+
+
+itemMicrFileName=111111151821416013006000244140726.txt
+
+151821416013006000244140726.txt is Deleted.
+
+
+itemMicrFileName=111111265541416013531015493140726.txt
+
+265541416013531015493140726.txt is Deleted.
+
+
+itemMicrFileName=111111267751416211202606160140726.txt
+
+267751416211202606160140726.txt is Deleted.
+
+
+itemMicrFileName=111111270362416013509006614140726.txt
+
+270362416013509006614140726.txt is Deleted.
+
+
+itemMicrFileName=111111373793416013201017484140726.txt
+
+373793416013201017484140726.txt is Deleted.
+
+
+itemMicrFileName=111111631305416013522021117140726.txt
+
+
+itemMicrFileName=111111908675415234201900263140726.txt
+
+908675415234201900263140726.txt is Deleted.
+(1+noOfCheques)::>>16
+counter::>>0
+Total number Of Cheque :15
+Total number Amount :4719705.0
+fileList.length=3
+recordCounter:0
+insertResult:0
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+fileList.length :60
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111631305416013522021117140726.txt
+(1+noOfCheques)::>>2
+counter::>>0
+Total number Of Cheque :15
+Total number Amount :4719705.0
+fileName==631305416013522021117140726
+fileName==631302416013522021117140726
+fileList.length=3
+recordCounter:0
+insertResult:0
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+fileList.length :60
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111631302416013522021117140726.txt
+
+631302416013522021117140726.txt is Deleted.
+(1+noOfCheques)::>>2
+counter::>>0
+Total number Of Cheque :15
+Total number Amount :4719705.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch002
+After pass=Branch002
+fileList.length=3
+CLO_BOFD:416886501
+CLO_SORTCD:416240155
+CLO_TRANCD:10
+CLO_AMOUNT:3000000
+CLO_PAYEE_ACCNO:0000305510009229
+MR BHENDWADE DIPAK  APPA
+CLO_PAYEE_ACCNMMR BHENDWADE DIPAK  APPA
+clearingType14
+clo_olbc14072026C0100036
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416049010
+CLO_TRANCD:29
+CLO_AMOUNT:14818000
+CLO_PAYEE_ACCNO:0020540200000611
+KHANDEKAR SHASHIKANT GANP
+CLO_PAYEE_ACCNMKHANDEKAR SHASHIKANT GANP
+clearingType14
+clo_olbc14072026C0100037
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416049154
+CLO_TRANCD:29
+CLO_AMOUNT:4140000
+CLO_PAYEE_ACCNO:0014910200012445
+MR GURAV SANJIVKUMAR  BH
+CLO_PAYEE_ACCNMMR GURAV SANJIVKUMAR  BH
+clearingType14
+clo_olbc14072026C0100038
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416387609
+CLO_TRANCD:11
+CLO_AMOUNT:80000000
+CLO_PAYEE_ACCNO:0050110001000023
+RANZUNZAR GRAMIN BIGER SH
+CLO_PAYEE_ACCNMRANZUNZAR GRAMIN BIGER SH
+clearingType14
+clo_olbc14072026C0100039
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416020152
+CLO_TRANCD:13
+CLO_AMOUNT:1188200
+CLO_PAYEE_ACCNO:0305833000000023
+SHRIPADMA AGENCY         
+CLO_PAYEE_ACCNMSHRIPADMA AGENCY
+clearingType14
+clo_olbc14072026C0100040
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+recordCounter:5
+insertResult:5
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+fileList.length :20
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111015615416387609980278140726.txt
+
+015615416387609980278140726.txt is Deleted.
+
+
+itemMicrFileName=111111036664416049010512054140726.txt
+
+036664416049010512054140726.txt is Deleted.
+
+
+itemMicrFileName=111111140491416049154511491140726.txt
+
+140491416049154511491140726.txt is Deleted.
+
+
+itemMicrFileName=111111289714416240155000620140726.txt
+
+289714416240155000620140726.txt is Deleted.
+
+
+itemMicrFileName=111111939278416020152000000140726.txt
+
+939278416020152000000140726.txt is Deleted.
+(1+noOfCheques)::>>6
+counter::>>0
+Total number Of Cheque :5
+Total number Amount :1031462.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+----------------------- merge.jsp --------------------------
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key
+After Creating ArrayList
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::015615
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::036664
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::140491
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::289714
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::939278
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000071
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::033426
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::039147
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::056876
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::119318
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::119321
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::214240
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::229164
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::256174
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::274860
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::306618
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::310580
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::398035
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::863281
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::936428
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::953142
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000003
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000004
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000167
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::001512
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::017979
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::017980
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::079174
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::083634
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::151821
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::265541
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::267751
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::270362
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::373793
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::631302
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::908675
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/6/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000432
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/8/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::056557
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/8/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::100311
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/8/ClearingOutward/Images/
+CIBF_416886000_14072026_132514_14_00000001_01.img#CIBF_416886000_14072026_132514_14_00000001_01.img$CXF_416886000_14072026_132514_14_00000001.XML#CXF_416886000_14072026_132514_14_00000001.XML$
+BPIBF_416886000_14_14072026_14072026_113048_60264036_00.img#BPIBF_416886000_14_14072026_14072026_113048_60264036_00.img$BPIBF_416886000_14_14072026_14072026_130131_60281850_00.img#BPIBF_416886000_14_14072026_14072026_130131_60281850_00.img$BPIBF_416886000_14_14072026_14072026_130427_60283090_00.img#BPIBF_416886000_14_14072026_14072026_130427_60283090_00.img$BPIBF_416886000_14_14072026_14072026_133218_60292811_00.img#BPIBF_416886000_14_14072026_14072026_133218_60292811_00.img$BPXF_416886000_14_14072026_14072026_113048_60264036.XML#BPXF_416886000_14_14072026_14072026_113048_60264036.XML$BPXF_416886000_14_14072026_14072026_130131_60281850.XML#BPXF_416886000_14_14072026_14072026_130131_60281850.XML$BPXF_416886000_14_14072026_14072026_130427_60283090.XML#BPXF_416886000_14_14072026_14072026_130427_60283090.XML$BPXF_416886000_14_14072026_14072026_133218_60292811.XML#BPXF_416886000_14_14072026_14072026_133218_60292811.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+fileList.length=3
+recordCounter:0
+insertResult:0
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+fileList.length :64
+fileList.length % 4 :0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_14072026_14072026_133247_60294092_00.img#BPIBF_416886000_14_14072026_14072026_133247_60294092_00.img$BPIBF_416886000_14_14072026_14072026_133300_60294480_00.img#BPIBF_416886000_14_14072026_14072026_133300_60294480_00.img$BPIBF_416886000_14_14072026_14072026_133506_60295882_00.img#BPIBF_416886000_14_14072026_14072026_133506_60295882_00.img$BPIBF_416886000_14_14072026_14072026_140533_60306040_00.img#BPIBF_416886000_14_14072026_14072026_140533_60306040_00.img$BPIBF_416886000_14_14072026_14072026_140535_60306192_00.img#BPIBF_416886000_14_14072026_14072026_140535_60306192_00.img$BPIBF_416886000_14_14072026_14072026_140545_60306824_00.img#BPIBF_416886000_14_14072026_14072026_140545_60306824_00.img$BPIBF_416886000_14_14072026_14072026_140800_60308570_00.img#BPIBF_416886000_14_14072026_14072026_140800_60308570_00.img$BPIBF_416886000_14_14072026_14072026_141118_60310778_00.img#BPIBF_416886000_14_14072026_14072026_141118_60310778_00.img$BPIBF_416886000_14_14072026_14072026_142331_60318111_00.img#BPIBF_416886000_14_14072026_14072026_142331_60318111_00.img$BPIBF_416886000_14_14072026_14072026_143414_60321294_00.img#BPIBF_416886000_14_14072026_14072026_143414_60321294_00.img$BPIBF_416886000_14_14072026_14072026_144136_60328408_00.img#BPIBF_416886000_14_14072026_14072026_144136_60328408_00.img$BPIBF_416886000_14_14072026_14072026_144937_60330506_00.img#BPIBF_416886000_14_14072026_14072026_144937_60330506_00.img$BPIBF_416886000_14_14072026_14072026_145244_60332166_00.img#BPIBF_416886000_14_14072026_14072026_145244_60332166_00.img$BPIBF_416886000_14_14072026_14072026_145256_60332415_00.img#BPIBF_416886000_14_14072026_14072026_145256_60332415_00.img$BPIBF_416886000_14_14072026_14072026_150448_60345897_00.img#BPIBF_416886000_14_14072026_14072026_150448_60345897_00.img$BPIBF_416886000_14_14072026_14072026_150555_60353180_00.img#BPIBF_416886000_14_14072026_14072026_150555_60353180_00.img$BPXF_416886000_14_14072026_14072026_133247_60294092.XML#BPXF_416886000_14_14072026_14072026_133247_60294092.XML$BPXF_416886000_14_14072026_14072026_133300_60294480.XML#BPXF_416886000_14_14072026_14072026_133300_60294480.XML$BPXF_416886000_14_14072026_14072026_133506_60295882.XML#BPXF_416886000_14_14072026_14072026_133506_60295882.XML$BPXF_416886000_14_14072026_14072026_140533_60306040.XML#BPXF_416886000_14_14072026_14072026_140533_60306040.XML$BPXF_416886000_14_14072026_14072026_140535_60306192.XML#BPXF_416886000_14_14072026_14072026_140535_60306192.XML$BPXF_416886000_14_14072026_14072026_140545_60306824.XML#BPXF_416886000_14_14072026_14072026_140545_60306824.XML$BPXF_416886000_14_14072026_14072026_140800_60308570.XML#BPXF_416886000_14_14072026_14072026_140800_60308570.XML$BPXF_416886000_14_14072026_14072026_141118_60310778.XML#BPXF_416886000_14_14072026_14072026_141118_60310778.XML$BPXF_416886000_14_14072026_14072026_142331_60318111.XML#BPXF_416886000_14_14072026_14072026_142331_60318111.XML$BPXF_416886000_14_14072026_14072026_143414_60321294.XML#BPXF_416886000_14_14072026_14072026_143414_60321294.XML$BPXF_416886000_14_14072026_14072026_144136_60328408.XML#BPXF_416886000_14_14072026_14072026_144136_60328408.XML$BPXF_416886000_14_14072026_14072026_144937_60330506.XML#BPXF_416886000_14_14072026_14072026_144937_60330506.XML$BPXF_416886000_14_14072026_14072026_145244_60332166.XML#BPXF_416886000_14_14072026_14072026_145244_60332166.XML$BPXF_416886000_14_14072026_14072026_145256_60332415.XML#BPXF_416886000_14_14072026_14072026_145256_60332415.XML$BPXF_416886000_14_14072026_14072026_150448_60345897.XML#BPXF_416886000_14_14072026_14072026_150448_60345897.XML$BPXF_416886000_14_14072026_14072026_150555_60353180.XML#BPXF_416886000_14_14072026_14072026_150555_60353180.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)

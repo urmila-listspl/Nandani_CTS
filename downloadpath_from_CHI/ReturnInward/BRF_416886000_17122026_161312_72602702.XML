@@ -1,0 +1,6 @@
+<FileHeader xmlns="urn:schemas-ncr-com:ECPIX:RF:FileStructure:010001" VersionNumber="010001" TestFileIndicator="P" CreationDate="17122026" CreationTime="161312" FileID="72602702">
+	<Item ItemSeqNo="41688650400002" PayorBankRoutNo="416259202" Amount="450000" AccountNo="058500" SerialNo="263770" TransCode="13" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="00">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<FileSummary TotalItemCount="1" TotalAmount="450000"/>
+</FileHeader>

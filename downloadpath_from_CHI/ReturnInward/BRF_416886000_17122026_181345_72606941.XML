@@ -1,0 +1,18 @@
+<FileHeader xmlns="urn:schemas-ncr-com:ECPIX:RF:FileStructure:010001" VersionNumber="010001" TestFileIndicator="P" CreationDate="17122026" CreationTime="181345" FileID="72606941">
+	<Item ItemSeqNo="41688650100002" PayorBankRoutNo="416833153" Amount="699000" AccountNo="000369" SerialNo="043798" TransCode="11" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="00">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<Item ItemSeqNo="41688650100000" PayorBankRoutNo="416049010" Amount="11813000" AccountNo="512054" SerialNo="036725" TransCode="29" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="00" ReturnReasonComment="Positive Response">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<Item ItemSeqNo="41688650600000" PayorBankRoutNo="416014025" Amount="303700" AccountNo="000023" SerialNo="024815" TransCode="11" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="00">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<Item ItemSeqNo="41688615100001" PayorBankRoutNo="416240151" Amount="4800000" AccountNo="053877" SerialNo="001105" TransCode="29" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="00">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<Item ItemSeqNo="41688650400001" PayorBankRoutNo="416013522" Amount="5000000" AccountNo="017047" SerialNo="097363" TransCode="10" PresentingBankRoutNo="416886000" PresentmentDate="17122026" CycleNo="01" ClearingType="14" ReturnReason="70">
+		<AddendA BOFDRoutNo="416886000" BOFDBusDate="17122026" IFSC="HDFC0CNSBLN"/>
+	</Item>
+	<FileSummary TotalItemCount="5" TotalAmount="22615700"/>
+</FileHeader>

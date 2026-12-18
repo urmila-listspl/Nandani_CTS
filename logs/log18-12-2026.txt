@@ -1,0 +1,66 @@
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=admin_1234
+After pass=admin_1234
+After ClassforName
+After ClassforName
+After txt_loginid=admin_1234
+After pass=admin_1234
+After ClassforName
+After ClassforName
+After txt_loginid=Nandani@12334
+After pass=Nandani@1234
+After ClassforName
+After ClassforName
+After txt_loginid=Nandani@12334
+After pass=Nandani@1234
+After ClassforName
+After ClassforName
+After txt_loginid=Nandani@12334
+After pass=Nandani@12334
+After ClassforName
+After ClassforName
+After txt_loginid=Nandani@12334
+After pass=Nandani@12334
+After ClassforName
+After ClassforName
+After txt_loginid=nandani@12334
+After pass=nandani@12334
+After ClassforName
+After ClassforName
+After txt_loginid=Branch008
+After pass=Branch008
+fileList.length=3
+CLO_BOFD:416886506
+CLO_SORTCD:416861560
+CLO_TRANCD:10
+CLO_AMOUNT:400000
+CLO_PAYEE_ACCNO:0007005110000062
+KAMBLE PARSHURAM SHIVA   
+CLO_PAYEE_ACCNMKAMBLE PARSHURAM SHIVA
+clearingType14
+clo_olbc18122026C0100011
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+verify create===true
+recordCounter:1
+insertResult:1
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/8/ClearingOutward/Images/
+fileList.length :4
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111002046416861560000447181226.txt
+
+002046416861560000447181226.txt is Deleted.
+(1+noOfCheques)::>>2
+counter::>>0
+Total number Of Cheque :1
+Total number Amount :4000.0

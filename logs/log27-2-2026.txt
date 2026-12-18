@@ -1,0 +1,1006 @@
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_27022026_27022026_091658_47894391_00.img#BPIBF_416886000_14_27022026_27022026_091658_47894391_00.img$BPIBF_416886000_14_27022026_27022026_091705_47895153_00.img#BPIBF_416886000_14_27022026_27022026_091705_47895153_00.img$BPIBF_416886000_14_27022026_27022026_104642_47900218_00.img#BPIBF_416886000_14_27022026_27022026_104642_47900218_00.img$BPXF_416886000_14_27022026_27022026_091658_47894391.XML#BPXF_416886000_14_27022026_27022026_091658_47894391.XML$BPXF_416886000_14_27022026_27022026_091705_47895153.XML#BPXF_416886000_14_27022026_27022026_091705_47895153.XML$BPXF_416886000_14_27022026_27022026_104642_47900218.XML#BPXF_416886000_14_27022026_27022026_104642_47900218.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+fileList.length=3
+CLO_BOFD:416886151
+CLO_SORTCD:416240201
+CLO_TRANCD:29
+CLO_AMOUNT:10000000
+CLO_PAYEE_ACCNO:0050200084310663
+SAKSHAM NAGARI SAHAKARI P
+CLO_PAYEE_ACCNMSAKSHAM NAGARI SAHAKARI P
+clearingType14
+clo_olbc27022026C0100001
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416863502
+CLO_TRANCD:11
+CLO_AMOUNT:2223100
+CLO_PAYEE_ACCNO:0003020300000004
+PENDINGPROCEEDSACCOUNT 
+CLO_PAYEE_ACCNMPENDINGPROCEEDSACCOUNT
+clearingType14
+clo_olbc27022026C0100002
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416863502
+CLO_TRANCD:11
+CLO_AMOUNT:85512400
+CLO_PAYEE_ACCNO:0003020300000004
+PENDINGPROCEEDSACCOUNT 
+CLO_PAYEE_ACCNMPENDINGPROCEEDSACCOUNT
+clearingType14
+clo_olbc27022026C0100003
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:403016022
+CLO_TRANCD:31
+CLO_AMOUNT:1560000
+CLO_PAYEE_ACCNO:0000003805914566
+POPULAR FOODS            
+CLO_PAYEE_ACCNMPOPULAR FOODS
+clearingType14
+clo_olbc27022026C0100004
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416026201
+CLO_TRANCD:29
+CLO_AMOUNT:10115000
+CLO_PAYEE_ACCNO:0377005010560233
+POPULAR FOODS            
+CLO_PAYEE_ACCNMPOPULAR FOODS
+clearingType14
+clo_olbc27022026C0100005
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:400259013
+CLO_TRANCD:13
+CLO_AMOUNT:19619500
+CLO_PAYEE_ACCNO:0117651100001304
+GANGASAGAR STONE CRUSHER 
+CLO_PAYEE_ACCNMGANGASAGAR STONE CRUSHER
+clearingType14
+clo_olbc27022026C0100006
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416406005
+CLO_TRANCD:11
+CLO_AMOUNT:2050000
+CLO_PAYEE_ACCNO:0020103790000024
+SANSKRUTI STONE CRUSHER A
+CLO_PAYEE_ACCNMSANSKRUTI STONE CRUSHER A
+clearingType14
+clo_olbc27022026C0100007
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416026201
+CLO_TRANCD:29
+CLO_AMOUNT:15760400
+CLO_PAYEE_ACCNO:0377005010560233
+SWABHIMANI NAGARI SAHAKAR
+CLO_PAYEE_ACCNMSWABHIMANI NAGARI SAHAKAR
+clearingType14
+clo_olbc27022026C0100008
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416060152
+CLO_TRANCD:29
+CLO_AMOUNT:730200
+CLO_PAYEE_ACCNO:0315150050800036
+SKENGINEERING          
+CLO_PAYEE_ACCNMSKENGINEERING
+clearingType14
+clo_olbc27022026C0100009
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416833501
+CLO_TRANCD:13
+CLO_AMOUNT:1000000
+CLO_PAYEE_ACCNO:0020005180000245
+VARDHMAN FOODS           
+CLO_PAYEE_ACCNMVARDHMAN FOODS
+clearingType14
+clo_olbc27022026C0100010
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416833153
+CLO_TRANCD:11
+CLO_AMOUNT:1251500
+CLO_PAYEE_ACCNO:0060011080000305
+PRAJ ENGINEER SERVICES   
+CLO_PAYEE_ACCNMPRAJ ENGINEER SERVICES
+clearingType14
+clo_olbc27022026C0100011
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416398012
+CLO_TRANCD:11
+CLO_AMOUNT:639200
+CLO_PAYEE_ACCNO:0000121101000780
+M S ANUJ MARKETING       
+CLO_PAYEE_ACCNMM S ANUJ MARKETING
+clearingType14
+clo_olbc27022026C0100012
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416211005
+CLO_TRANCD:30
+CLO_AMOUNT:1666100
+CLO_PAYEE_ACCNO:0923030029468435
+M S ANUJ MARKETING       
+CLO_PAYEE_ACCNMM S ANUJ MARKETING
+clearingType14
+clo_olbc27022026C0100013
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416861549
+CLO_TRANCD:10
+CLO_AMOUNT:1190000
+CLO_PAYEE_ACCNO:0018805110008633
+JAIKISAN KURSHI SEVA KEND
+CLO_PAYEE_ACCNMJAIKISAN KURSHI SEVA KEND
+clearingType14
+clo_olbc27022026C0100014
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416089201
+CLO_TRANCD:30
+CLO_AMOUNT:1142400
+CLO_PAYEE_ACCNO:0300002000005264
+PRECITHERM INDUSTRIES    
+CLO_PAYEE_ACCNMPRECITHERM INDUSTRIES
+clearingType14
+clo_olbc27022026C0100019
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886151
+CLO_SORTCD:416026154
+CLO_TRANCD:29
+CLO_AMOUNT:283300
+CLO_PAYEE_ACCNO:0345601010422293
+PRECITHERM INDUSTRIES    
+CLO_PAYEE_ACCNMPRECITHERM INDUSTRIES
+clearingType14
+clo_olbc27022026C0100020
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+verify create===true
+recordCounter:16
+insertResult:16
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+fileList.length :64
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111000025416861549000783270226.txt
+
+000025416861549000783270226.txt is Deleted.
+
+
+itemMicrFileName=111111000127416240201037567270226.txt
+
+000127416240201037567270226.txt is Deleted.
+
+
+itemMicrFileName=111111000977416406005000024270226.txt
+
+000977416406005000024270226.txt is Deleted.
+
+
+itemMicrFileName=111111003066416089201000000270226.txt
+
+003066416089201000000270226.txt is Deleted.
+
+
+itemMicrFileName=111111030201416211005000376270226.txt
+
+030201416211005000376270226.txt is Deleted.
+
+
+itemMicrFileName=111111038092416833501000245270226.txt
+
+038092416833501000245270226.txt is Deleted.
+
+
+itemMicrFileName=111111040971416833153000305270226.txt
+
+040971416833153000305270226.txt is Deleted.
+
+
+itemMicrFileName=111111107250416026154345600270226.txt
+
+107250416026154345600270226.txt is Deleted.
+
+
+itemMicrFileName=111111119858403016022002382270226.txt
+
+119858403016022002382270226.txt is Deleted.
+
+
+itemMicrFileName=111111120493416863502000004270226.txt
+
+120493416863502000004270226.txt is Deleted.
+
+
+itemMicrFileName=111111120540416863502000004270226.txt
+
+120540416863502000004270226.txt is Deleted.
+
+
+itemMicrFileName=111111159418400259013011700270226.txt
+
+159418400259013011700270226.txt is Deleted.
+
+
+itemMicrFileName=111111195092416060152010315270226.txt
+
+195092416060152010315270226.txt is Deleted.
+
+
+itemMicrFileName=111111223657416398012000780270226.txt
+
+223657416398012000780270226.txt is Deleted.
+
+
+itemMicrFileName=111111758410416026201377000270226.txt
+
+758410416026201377000270226.txt is Deleted.
+
+
+itemMicrFileName=111111758411416026201377000270226.txt
+
+758411416026201377000270226.txt is Deleted.
+(1+noOfCheques)::>>17
+counter::>>0
+Total number Of Cheque :16
+Total number Amount :1547431.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+After ClassforName
+After ClassforName
+After txt_loginid=Branch002
+After pass=Branch002
+fileList.length=3
+CLO_BOFD:416886501
+CLO_SORTCD:416259154
+CLO_TRANCD:31
+CLO_AMOUNT:1754800
+CLO_PAYEE_ACCNO:1822104000012476
+NANDANI  BHAJ WA FAL U
+CLO_PAYEE_ACCNMNANDANI  BHAJ WA FAL U
+clearingType14
+clo_olbc27022026C0100015
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416240201
+CLO_TRANCD:29
+CLO_AMOUNT:700000
+CLO_PAYEE_ACCNO:0050200011405155
+HERALAGE DILIP  ASHOK    
+CLO_PAYEE_ACCNMHERALAGE DILIP  ASHOK
+clearingType14
+clo_olbc27022026C0100016
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416386153
+CLO_TRANCD:10
+CLO_AMOUNT:1500000
+CLO_PAYEE_ACCNO:0004001100016663
+MR PATIL GANESH  BAPU   
+CLO_PAYEE_ACCNMMR PATIL GANESH  BAPU
+clearingType14
+clo_olbc27022026C0100017
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:413002369
+CLO_TRANCD:29
+CLO_AMOUNT:300000
+CLO_PAYEE_ACCNO:0000044872157407
+PRINCE CREATION          
+CLO_PAYEE_ACCNMPRINCE CREATION
+clearingType14
+clo_olbc27022026C0100018
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:415532476
+CLO_TRANCD:29
+CLO_AMOUNT:1884100
+CLO_PAYEE_ACCNO:0075864400001456
+PRINCE CREATION          
+CLO_PAYEE_ACCNMPRINCE CREATION
+clearingType14
+clo_olbc27022026C0100021
+clrType to insert:14
+
+ttempCnt=1
+CLO_BOFD:416886501
+CLO_SORTCD:416002002
+CLO_TRANCD:31
+CLO_AMOUNT:23575000
+CLO_PAYEE_ACCNO:0000030117144642
+MR PATIL MAHAVEER  RAOSA
+CLO_PAYEE_ACCNMMR PATIL MAHAVEER  RAOSA
+clearingType14
+clo_olbc27022026C0100022
+clrType to insert:14
+
+ttempCnt=1
+Before File Delete
+recordCounter:6
+insertResult:6
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+fileList.length :24
+fileList.length % 4 :0
+
+
+itemMicrFileName=111111004564416002002000000270226.txt
+
+004564416002002000000270226.txt is Deleted.
+
+
+itemMicrFileName=111111013821416240201018892270226.txt
+
+013821416240201018892270226.txt is Deleted.
+
+
+itemMicrFileName=111111075613416259154182200270226.txt
+
+075613416259154182200270226.txt is Deleted.
+
+
+itemMicrFileName=111111077138416386153000001270226.txt
+
+077138416386153000001270226.txt is Deleted.
+
+
+itemMicrFileName=111111257231415532476001153270226.txt
+
+257231415532476001153270226.txt is Deleted.
+
+
+itemMicrFileName=111111425841413002369000490270226.txt
+
+425841413002369000490270226.txt is Deleted.
+(1+noOfCheques)::>>7
+counter::>>0
+Total number Of Cheque :6
+Total number Amount :297139.0
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+----------------------- merge.jsp --------------------------
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key
+After Creating ArrayList
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::004564
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::013821
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::075613
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::077138
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::257231
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::425841
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/2/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000025
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000127
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::000977
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::003066
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::030201
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::038092
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::040971
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::107250
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::119858
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::120493
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::120540
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::159418
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::195092
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::223657
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::758410
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+**** 8 **** 
+ Exit from micrEncryptedData
+chqNo::::758411
+
+imageFilePath=/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+CIBF_416886000_27022026_125447_14_00000001_01.img#CIBF_416886000_27022026_125447_14_00000001_01.img$CXF_416886000_27022026_125447_14_00000001.XML#CXF_416886000_27022026_125447_14_00000001.XML$
+serverDir/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI
+
+	 al_img.size():1
+
+	 al_xml.size():1
+!!!!!!!!!!!!!!!!!!!!!!!!!!1 start readOutwardCXF !!!!!!!!!!!!!!!!!!!!!!!! 
+ImageViewData cnt1
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=0~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt2
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=11862~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt3
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=15420~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt4
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=51035~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt5
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=68928~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt6
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=72598~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt7
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=114265~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt8
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=128671~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt9
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=132369~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt10
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=166348~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt11
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=178423~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt12
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=182128~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt13
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=212093~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt14
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=224967~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt15
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=229380~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt16
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=264510~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt17
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=277324~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt18
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=281169~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt19
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=318999~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt20
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=331906~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt21
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=337733~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt22
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=368386~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt23
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=383423~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt24
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=388056~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt25
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=430978~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt26
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=444240~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt27
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=448325~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt28
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=485525~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt29
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=501154~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt30
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=506513~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt31
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=540136~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt32
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=555792~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt33
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=560762~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt34
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=596425~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt35
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=610354~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt36
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=614798~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt37
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=650725~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt38
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=664776~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt39
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=670179~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt40
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=706093~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt41
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=723794~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt42
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=728523~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt43
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=768345~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt44
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=784194~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt45
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=787777~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt46
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=825436~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt47
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=840545~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt48
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=845188~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt49
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=882564~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt50
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=897515~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt51
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=901150~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt52
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=938741~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt53
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=952132~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt54
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=957170~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt55
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=991649~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt56
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1004434~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt57
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1009462~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt58
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1044183~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt59
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1058231~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt60
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1063233~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt61
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1099498~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt62
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1118284~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt63
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1122172~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt64
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1160716~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt65
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1180478~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+ImageViewData cnt66
+
+FileName=CIBF_416886000_27022026_125447_14_00000001_01.img
+imgDsFinal===~SecurityKeySize=2048~DigitalSignatureDataOffset=1185330~DigitalSignatureMethod=RSA_with_SHA256~DigitalSignatureLength=256~Source=Capture~
+ImageViewDetail
+
+Image File Size=1227826
+
+Image File Size=1227826
+*** Exit from DownloadServlet.jsp ::: retValSUCCESS
+!!!!!!!!!!!!!!!!!!	in fetch_verify_cheques.jsp
+path===/u01/Apache10_Nandani/webapps/Nandani_CTS/downloadpath_from_CHI/ClearingInward/
+textFileNames.length===13
+textFileNames11===BPIBF_416886000_14_27022026_27022026_091658_47894391_00.img
+textFileNames11===BPIBF_416886000_14_27022026_27022026_091705_47895153_00.img
+textFileNames11===BPIBF_416886000_14_27022026_27022026_104642_47900218_00.img
+textFileNames11===BPXF_416886000_14_27022026_27022026_091658_47894391.XML
+textFileNames11===BPXF_416886000_14_27022026_27022026_091705_47895153.XML
+textFileNames11===BPXF_416886000_14_27022026_27022026_104642_47900218.XML
+textFileNames11===Images
+textFileNames11===14_To_CBS_Clearing_Inward.txt
+textFileNames11===14_To_CBS_Clearing_Inward_2.txt
+textFileNames11===14_To_CBS_Clearing_Inward_6.txt
+textFileNames11===Images.zip
+textFileNames11===14_To_CBS_Clearing_Inward.zip
+textFileNames11===14_Clearing_Verify.txt
+totalAmt===10000000
+totalAmt===12223100
+totalAmt===97735500
+totalAmt===99295500
+totalAmt===109410500
+totalAmt===129030000
+totalAmt===131080000
+totalAmt===146840400
+totalAmt===147570600
+totalAmt===148570600
+totalAmt===149822100
+totalAmt===150461300
+totalAmt===152127400
+totalAmt===153317400
+totalAmt===154459800
+totalAmt===154743100
+totalAmt===156497900
+totalAmt===157197900
+totalAmt===158697900
+totalAmt===158997900
+totalAmt===160882000
+totalAmt===184457000
+
+
+004564_416002002#004564_416002002#00000f_416886501004564000_G.jpg#0000023575000#14$013821_416240201#013821_416240201#00000f_416886501013821001_G.jpg#0000000700000#14$075613_416259154#075613_416259154#00000f_416886501075613002_G.jpg#0000001754800#14$077138_416386153#077138_416386153#00000f_416886501077138003_G.jpg#0000001500000#14$257231_415532476#257231_415532476#00000f_416886501257231004_G.jpg#0000001884100#14$425841_413002369#425841_413002369#00000f_416886501425841005_G.jpg#0000000300000#14$000025_416861549#000025_416861549#00000f_416886151000025006_G.jpg#0000001190000#14$000127_416240201#000127_416240201#00000f_416886151000127007_G.jpg#0000010000000#14$000977_416406005#000977_416406005#00000f_416886151000977008_G.jpg#0000002050000#14$003066_416089201#003066_416089201#00000f_416886151003066009_G.jpg#0000001142400#14$030201_416211005#030201_416211005#00000f_416886151030201010_G.jpg#0000001666100#14$038092_416833501#038092_416833501#00000f_416886151038092011_G.jpg#0000001000000#14$040971_416833153#040971_416833153#00000f_416886151040971012_G.jpg#0000001251500#14$107250_416026154#107250_416026154#00000f_416886151107250013_G.jpg#0000000283300#14$119858_403016022#119858_403016022#00000f_416886151119858014_G.jpg#0000001560000#14$120493_416863502#120493_416863502#00000f_416886151120493015_G.jpg#0000085512400#14$120540_416863502#120540_416863502#00000f_416886151120540016_G.jpg#0000002223100#14$159418_400259013#159418_400259013#00000f_416886151159418017_G.jpg#0000019619500#14$195092_416060152#195092_416060152#00000f_416886151195092018_G.jpg#0000000730200#14$223657_416398012#223657_416398012#00000f_416886151223657019_G.jpg#0000000639200#14$758410_416026201#758410_416026201#00000f_416886151758410020_G.jpg#0000010115000#14$758411_416026201#758411_416026201#00000f_416886151758411021_G.jpg#0000015760400#14$!A!14!Q!!A!22!A!1844570.00!A!SUCCESS
+
+
+--- exit from fetch_verify_cheques chqBuffer::>>
+fileList.length=3
+recordCounter:0
+insertResult:0
+ inside prepareMICARdata $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+----------- 111 -----------/u01/Apache10_Nandani/webapps/Nandani_CTS/uploadpath_to_CHI/3/ClearingOutward/Images/
+fileList.length :64
+fileList.length % 4 :0
+BPIBF_416886000_14_27022026_27022026_111407_47902584_00.img#BPIBF_416886000_14_27022026_27022026_111407_47902584_00.img$BPIBF_416886000_14_27022026_27022026_121514_47912622_00.img#BPIBF_416886000_14_27022026_27022026_121514_47912622_00.img$BPIBF_416886000_14_27022026_27022026_124920_47921230_00.img#BPIBF_416886000_14_27022026_27022026_124920_47921230_00.img$BPXF_416886000_14_27022026_27022026_111407_47902584.XML#BPXF_416886000_14_27022026_27022026_111407_47902584.XML$BPXF_416886000_14_27022026_27022026_121514_47912622.XML#BPXF_416886000_14_27022026_27022026_121514_47912622.XML$BPXF_416886000_14_27022026_27022026_124920_47921230.XML#BPXF_416886000_14_27022026_27022026_124920_47921230.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_27022026_27022026_141933_47949845_00.img#BPIBF_416886000_14_27022026_27022026_141933_47949845_00.img$BPIBF_416886000_14_27022026_27022026_141947_47950564_00.img#BPIBF_416886000_14_27022026_27022026_141947_47950564_00.img$BPIBF_416886000_14_27022026_27022026_141948_47950876_00.img#BPIBF_416886000_14_27022026_27022026_141948_47950876_00.img$BPIBF_416886000_14_27022026_27022026_145139_47966364_00.img#BPIBF_416886000_14_27022026_27022026_145139_47966364_00.img$BPIBF_416886000_14_27022026_27022026_145144_47966478_00.img#BPIBF_416886000_14_27022026_27022026_145144_47966478_00.img$BPIBF_416886000_14_27022026_27022026_145150_47966648_00.img#BPIBF_416886000_14_27022026_27022026_145150_47966648_00.img$BPIBF_416886000_14_27022026_27022026_145206_47967477_00.img#BPIBF_416886000_14_27022026_27022026_145206_47967477_00.img$BPIBF_416886000_14_27022026_27022026_145552_47971351_00.img#BPIBF_416886000_14_27022026_27022026_145552_47971351_00.img$BPIBF_416886000_14_27022026_27022026_150317_47973016_00.img#BPIBF_416886000_14_27022026_27022026_150317_47973016_00.img$BPIBF_416886000_14_27022026_27022026_150328_47973300_00.img#BPIBF_416886000_14_27022026_27022026_150328_47973300_00.img$BPIBF_416886000_14_27022026_27022026_150621_47975060_00.img#BPIBF_416886000_14_27022026_27022026_150621_47975060_00.img$BPIBF_416886000_14_27022026_27022026_150714_47979178_00.img#BPIBF_416886000_14_27022026_27022026_150714_47979178_00.img$BPXF_416886000_14_27022026_27022026_141933_47949845.XML#BPXF_416886000_14_27022026_27022026_141933_47949845.XML$BPXF_416886000_14_27022026_27022026_141947_47950564.XML#BPXF_416886000_14_27022026_27022026_141947_47950564.XML$BPXF_416886000_14_27022026_27022026_141948_47950876.XML#BPXF_416886000_14_27022026_27022026_141948_47950876.XML$BPXF_416886000_14_27022026_27022026_145139_47966364.XML#BPXF_416886000_14_27022026_27022026_145139_47966364.XML$BPXF_416886000_14_27022026_27022026_145144_47966478.XML#BPXF_416886000_14_27022026_27022026_145144_47966478.XML$BPXF_416886000_14_27022026_27022026_145150_47966648.XML#BPXF_416886000_14_27022026_27022026_145150_47966648.XML$BPXF_416886000_14_27022026_27022026_145206_47967477.XML#BPXF_416886000_14_27022026_27022026_145206_47967477.XML$BPXF_416886000_14_27022026_27022026_145552_47971351.XML#BPXF_416886000_14_27022026_27022026_145552_47971351.XML$BPXF_416886000_14_27022026_27022026_150317_47973016.XML#BPXF_416886000_14_27022026_27022026_150317_47973016.XML$BPXF_416886000_14_27022026_27022026_150328_47973300.XML#BPXF_416886000_14_27022026_27022026_150328_47973300.XML$BPXF_416886000_14_27022026_27022026_150621_47975060.XML#BPXF_416886000_14_27022026_27022026_150621_47975060.XML$BPXF_416886000_14_27022026_27022026_150714_47979178.XML#BPXF_416886000_14_27022026_27022026_150714_47979178.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+BPIBF_416886000_14_27022026_27022026_150719_47979788_00.img#BPIBF_416886000_14_27022026_27022026_150719_47979788_00.img$BPIBF_416886000_14_27022026_27022026_150748_47982370_00.img#BPIBF_416886000_14_27022026_27022026_150748_47982370_00.img$BPXF_416886000_14_27022026_27022026_150719_47979788.XML#BPXF_416886000_14_27022026_27022026_150719_47979788.XML$BPXF_416886000_14_27022026_27022026_150748_47982370.XML#BPXF_416886000_14_27022026_27022026_150748_47982370.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+After ClassforName
+After ClassforName
+After txt_loginid=Branch006
+After pass=Branch006
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003

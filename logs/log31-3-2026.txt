@@ -1,0 +1,134 @@
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_31032026_31032026_090612_50858547_00.img#BPIBF_416886000_14_31032026_31032026_090612_50858547_00.img$BPIBF_416886000_14_31032026_31032026_103344_50869359_00.img#BPIBF_416886000_14_31032026_31032026_103344_50869359_00.img$BPXF_416886000_14_31032026_31032026_090612_50858547.XML#BPXF_416886000_14_31032026_31032026_090612_50858547.XML$BPXF_416886000_14_31032026_31032026_103344_50869359.XML#BPXF_416886000_14_31032026_31032026_103344_50869359.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_downloadpath_from_CHI Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_LOGINSTYLE Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_downloadpath_from_CHI Exception in getConfValByNm():::::java.lang.NullPointerException
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_downloadpath_from_CHI Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_LOGINSTYLE Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_downloadpath_from_CHI Exception in getConfValByNm():::::java.lang.NullPointerException
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_31032026_31032026_111021_50872573_00.img#BPIBF_416886000_14_31032026_31032026_111021_50872573_00.img$BPXF_416886000_14_31032026_31032026_111021_50872573.XML#BPXF_416886000_14_31032026_31032026_111021_50872573.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_PPS_CONNECTED Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_LOGINSTYLE Exception in getConfValByNm():::::java.lang.NullPointerException
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_CONTINUE_CLEARING_FLG Exception in getConfValByNm():::::java.lang.NullPointerException
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_OURVERSIONNO Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_uploadpath_to_chi Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_CONTINUE_CLEARING_FLG Exception in getConfValByNm():::::java.lang.NullPointerException
+Cant Find value for CFG_ENCRY_DECRYPT_FLG Exception in getConfValByNm():::::java.lang.NullPointerException
+Can not find config_cts.ini--------------java.sql.SQLRecoverableException: ORA-01034: ORACLE not available
+ORA-27101: shared memory realm does not exist
+Linux-x86_64 Error: 2: No such file or directory
+Additional information: 4480
+Additional information: -1236426173
+
+Cant Find value for CFG_OURVERSIONNO Exception in getConfValByNm():::::java.lang.NullPointerException
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+After ClassforName
+After ClassforName
+After txt_loginid=Branch003
+After pass=Branch003
+BPIBF_416886000_14_31032026_31032026_120821_50880834_00.img#BPIBF_416886000_14_31032026_31032026_120821_50880834_00.img$BPXF_416886000_14_31032026_31032026_120821_50880834.XML#BPXF_416886000_14_31032026_31032026_120821_50880834.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+BPIBF_416886000_14_31032026_31032026_133439_50904314_00.img#BPIBF_416886000_14_31032026_31032026_133439_50904314_00.img$BPXF_416886000_14_31032026_31032026_133439_50904314.XML#BPXF_416886000_14_31032026_31032026_133439_50904314.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+BPIBF_416886000_14_31032026_31032026_140731_50912012_00.img#BPIBF_416886000_14_31032026_31032026_140731_50912012_00.img$BPIBF_416886000_14_31032026_31032026_141034_50913053_00.img#BPIBF_416886000_14_31032026_31032026_141034_50913053_00.img$BPXF_416886000_14_31032026_31032026_140731_50912012.XML#BPXF_416886000_14_31032026_31032026_140731_50912012.XML$BPXF_416886000_14_31032026_31032026_141034_50913053.XML#BPXF_416886000_14_31032026_31032026_141034_50913053.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
+BPIBF_416886000_14_31032026_31032026_151852_50931767_00.img#BPIBF_416886000_14_31032026_31032026_151852_50931767_00.img$BPIBF_416886000_14_31032026_31032026_151857_50931855_00.img#BPIBF_416886000_14_31032026_31032026_151857_50931855_00.img$BPXF_416886000_14_31032026_31032026_151852_50931767.XML#BPXF_416886000_14_31032026_31032026_151852_50931767.XML$BPXF_416886000_14_31032026_31032026_151857_50931855.XML#BPXF_416886000_14_31032026_31032026_151857_50931855.XML$
+!!!!!!!!!!!!!!!!!!	in fetch_inward_cheques.jsp
+
+
+alias=====LIST---------
+
+
+In getPrivateKey alias=====LIST---------
+In NEW LOGIC##########
+
+--------------------/u01/Apache10_Nandani/bin
+Found Key===java.io.FileNotFoundException: /u01/Apache10_Nandani/webapps/Nandani_CTS\WEB-INF\classes\cts\listca.pfx (No such file or directory)
